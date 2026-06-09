@@ -1,0 +1,5 @@
+node_modules/
+.costmodel/
+.claude/
+*.log
+.DS_Store
