@@ -2,7 +2,7 @@
 
 [![npm](https://img.shields.io/npm/v/dev-cost-estimator.svg)](https://www.npmjs.com/package/dev-cost-estimator)
 [![CI](https://github.com/mbuske/dev-cost-estimator/actions/workflows/ci.yml/badge.svg)](https://github.com/mbuske/dev-cost-estimator/actions/workflows/ci.yml)
-[![license: MIT](https://img.shields.io/npm/l/dev-cost-estimator.svg)](LICENSE)
+[![license: MIT](https://img.shields.io/github/license/mbuske/dev-cost-estimator)](LICENSE)
 [![node](https://img.shields.io/node/v/dev-cost-estimator.svg)](package.json)
 
 Zero-dependency CLI that estimates the classical (human) development cost of **any git
