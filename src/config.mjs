@@ -6,11 +6,14 @@ function isPlainObject(v) {
   return v != null && typeof v === 'object' && !Array.isArray(v)
 }
 
+const PROTO_KEYS = new Set(['__proto__', 'constructor', 'prototype'])
+
 /** Deep-merge: plain objects merge recursively; arrays and scalars from `over` replace. */
 export function deepMerge(base, over) {
   if (!isPlainObject(over)) return over
   const out = { ...base }
   for (const k of Object.keys(over)) {
+    if (PROTO_KEYS.has(k)) continue // drop prototype-polluting keys from untrusted config
     out[k] = isPlainObject(base?.[k]) && isPlainObject(over[k]) ? deepMerge(base[k], over[k]) : over[k]
   }
   return out
